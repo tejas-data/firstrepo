@@ -1,1 +1,3 @@
 Hello Git!
+This is my second line
+This change is on the new-feature branch
